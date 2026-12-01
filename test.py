@@ -1,1 +1,1 @@
-print("I'm Freaking tierd:(")
+print("I'm Freakin")
